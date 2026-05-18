@@ -1,0 +1,140 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: #f8fafc;
+    color: #0f172a;
+    font-family: 'DM Sans', sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #e2e8f0;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #94a3b8;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #64748b;
+  }
+}
+
+@layer components {
+  .card {
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 1.5rem;
+  }
+  .input-base {
+    width: 100%;
+    background-color: #ffffff;
+    border: 1px solid #94a3b8;
+    border-radius: 1.25rem;
+    padding: 0.75rem 1rem;
+    font-size: 0.875rem;
+    color: #0f172a;
+    outline: none;
+    transition: all 0.2s;
+  }
+  .input-base::placeholder {
+    color: #64748b;
+  }
+  .input-base:focus {
+    border-color: #65a30d;
+    box-shadow: 0 0 0 0.25rem rgba(101, 163, 13, 0.1);
+  }
+  .btn-primary {
+    background-color: #65a30d;
+    color: #0f172a;
+    font-weight: 600;
+    border-radius: 1.25rem;
+    padding: 0.625rem 1.25rem;
+    font-size: 0.875rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.2s;
+  }
+  .btn-primary:hover {
+    background-color: #84cc16;
+  }
+  .btn-primary:active {
+    transform: scale(0.98);
+  }
+  .btn-ghost {
+    background-color: #e2e8f0;
+    color: #0f172a;
+    border-radius: 1.25rem;
+    padding: 0.625rem 1.25rem;
+    font-size: 0.875rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.2s;
+  }
+  .btn-ghost:hover {
+    background-color: #cbd5e1;
+  }
+  .btn-danger {
+    @apply bg-rose-500/10 hover:bg-rose-500/20 text-rose-600 border border-rose-500/20
+      rounded-lg px-3 py-1.5 text-xs transition-all duration-200 flex items-center gap-1.5;
+  }
+  .label {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 0.5rem;
+  }
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 0.3125rem 0.625rem;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 500;
+  }
+  .step-row {
+    background-color: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 1rem;
+    padding: 1rem;
+    transition: all 0.2s;
+  }
+  .step-row:hover {
+    border-color: #94a3b8;
+  }
+  .skeleton {
+    background-image: linear-gradient(
+      90deg,
+      #e2e8f0 0%,
+      #f8fafc 50%,
+      #e2e8f0 100%
+    );
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+    border-radius: 0.75rem;
+  }
+}
+
+.light-theme .text-white {
+  color: #0f172a !important;
+}
+.light-theme .hover\:text-white:hover {
+  color: #0f172a !important;
+}
